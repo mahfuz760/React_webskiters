@@ -1,0 +1,20 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cus-nav {position: absolute; top: 10px; width: 100%;}
+.banner {width: 100%;}
+.about, .my-port {margin: 100px 0;}
+.carousel-item img {width: 100%;}
+
+.box-wrapper {padding: 30px 20px; background-color: #ccc; border-radius: 10px; height: 100%;}
+
+.img-wrap {position: relative;}
+.mnx {width: 100%; height: 100%; margin-bottom: 15px; position: relative;}
+.mnx img {width: 100%; height: 300px; object-fit: cover;}
+
+.mx-des {color: #fff;width: 100%;height: 35px;background: #000;z-index: 999;position: absolute;text-align: center; bottom: 13px; transition: 0.5s; display: none;}
+.img-wrap:hover .mx-des {display: block;}
+.img-wrap {padding: 10px;}
+.slick-prev:before, .slick-next:before {color: #000;}
